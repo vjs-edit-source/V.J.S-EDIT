@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Vjs Edit</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container {
+            max-width: 1000px;
+            margin: 100px auto;
+            padding: 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+        }
+
+        .login-screen {
+            max-width: 400px;
+            margin: 150px auto;
+            text-align: center;
+        }
+
+        .design-list-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+
+        .design-thumb {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-right: 15px;
+        }
+
+        .design-info {
+            flex-grow: 1;
+        }
+
+        .delete-btn {
+            background: rgba(255, 0, 0, 0.2);
+            color: #ff4d4d;
+            border: 1px solid #ff4d4d;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .delete-btn:hover {
+            background: #ff4d4d;
+            color: white;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .export-area {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><span>V.J.S</span> EDIT </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#gallery">Gallery</a></li>
+                    <li><a href="studio.html">Studio</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="admin.html" class="active">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+            <h7>Where Creativity Meets Precision </h7>
+        </div>
+    </header>
+
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-screen admin-container">
+        <h2>Admin Login</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <input type="password" id="password" class="form-control" placeholder="Enter Password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="admin-container hidden">
+        <div class="admin-header">
+            <h2>Design Content Manager</h2>
+            <button id="logoutBtn" class="btn" style="font-size: 0.8rem; padding: 8px 15px;">Logout</button>
+        </div>
+
+        <!-- Add Design Form -->
+        <div class="add-design-section" style="margin-bottom: 40px;">
+            <h3>Add New Design</h3>
+            <form id="addDesignForm">
+                <div class="form-group">
+                    <label>Title</label>
+                    <input type="text" id="newTitle" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="newCategory" class="form-control">
+                        <option>Stickers</option>
+                        <option>Posters</option>
+                        <option>Logos</option>
+                        <option>Banners</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="newImage">Upload Image</label>
+                    <input type="file" id="newImage" class="form-control" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <input type="text" id="newDesc" class="form-control">
+                </div>
+                <button type="submit" class="btn">Add Design</button>
+            </form>
+        </div>
+
+        <!-- Design List -->
+        <div class="design-list-section">
+            <h3>Current Designs</h3>
+            <div id="adminDesignList">
+                <!-- Items injected here -->
+            </div>
+        </div>
+
+        <!-- Export -->
+        <div class="export-area">
+            <h3>Data Persistence (Deploy to Public)</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 10px;">
+                To make your changes public, you must update the website code.
+                <br>1. Click <b>"Download data.js"</b> below.
+                <br>2. Replace the <code>data.js</code> file in your project folder with this new one.
+                <br>3. Commit and push your changes to GitHub.
+            </p>
+            <div style="display: flex; gap: 10px;">
+                <button id="downloadBtn" class="btn" style="background: var(--accent-color); color: #000;">Download
+                    data.js</button>
+                <button id="exportBtn" class="btn">Copy to Clipboard</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>

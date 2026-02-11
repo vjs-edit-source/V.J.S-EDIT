@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V.J.S Edit | Premium Graphic Design</title>
+    <meta name="description"
+        content="Premium graphic design details by Vjs Edit. Stickers, Posters, Logos, Banners and more.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><span>V.J.S</span> EDIT </a>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="studio.html">Studio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+            <h7>Where Creativity Meets Precision </h7>
+            <!-- <a href="index.html" class="logo"> <span></span></a> -->
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1 data-aos="fade-up">Creative Vision <br><span>Refined Design</span></h1>
+            <p data-aos="fade-up" data-aos-delay="400">We craft unique visual identities. From custom stickers to
+                cinematic posters, we bring your ideas to life.</p>
+            <a href="#gallery" class="btn" data-aos="fade-up" data-aos-delay="400">View Our Work</a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-in">Our Portfolio</h2>
+
+            <div class="filters" id="categoryFilters" data-aos="fade-up">
+                <!-- Filters will be injected by JS -->
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Items will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-in">Start Your Project</h2>
+            <p class="contact-desc">Ready to start your next project? Contact us directly or fill out the form.
+            <!-- Contact Form -->
+            <form class="contact-form" action="https://formspree.io/f/mjgeggea" method="POST" data-aos="fade-left">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="Email"> Email</label>
+                    <input type="text" id="Email" name="Email" class="form-control" placeholder="example@gmail.com"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Design Type</label>
+                    <select id="type" name="type" class="form-control">
+                        <option>Sticker</option>
+                        <option>Poster</option>
+                        <option>Logo</option>
+                        <option>Banner</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" class="form-control"
+                        placeholder="Tell us about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Request</button>
+            </form>
+        </div>
+        <div>
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info" data-aos="fade-right">
+                    <h3> Get In Touch</h3>
+                    </p>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>vjsrobotics@gmail.com</span>
+                    </div>
+                    <!-- <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Mumbai, India</span>
+                    </div> -->
+
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i> vjs19149</a>
+
+                        <!-- <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a> -->
+                    </div>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook"></i> Vjs Edit </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Vjs Edit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
